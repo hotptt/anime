@@ -1,5 +1,4 @@
 import React, { useEffect, useMemo, useState, useCallback } from "react";
-import { Platform } from "react-native";
 import { NavigationContainer } from "@react-navigation/native";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { Ionicons } from "@expo/vector-icons";
@@ -174,8 +173,6 @@ export default function App() {
           {() => (
             <HomeScreen
               toWatch={airingList}
-              updateAnime={updateAnime}
-              deleteAnime={deleteFromToWatch}
             />
           )}
         </Tab.Screen>
@@ -196,7 +193,6 @@ export default function App() {
           {() => (
             <CompletedListScreen
               completed={completedSeriesList}
-              addAnime={addAnime}
               updateAnime={updateAnime}
               deleteAnime={deleteFromToWatch}
             />
